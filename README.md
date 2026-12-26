@@ -1,2 +1,2 @@
-# Python and NumPy practice
-My Python and NumPy learning journey and projects.
+# Python practice
+My Python learning journey and projects.
